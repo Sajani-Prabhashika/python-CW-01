@@ -1,0 +1,69 @@
+
+	*************************Processed outcomes for traffic_data15062024.csv***************************
+
+The total number of vehicles for this date is: 1037
+The total number of trucks recorded for this date is: 109
+The total number of electric vehicles recorded for this date is: 368
+The total number of two-wheeled vehicles for this date is: 1037
+The total number of Buses leaving Elm Avenue/Rabbit Road heading North is: 15
+The total number of vehicles through both junctions not turning left or right is: 363
+The percentage of total vehicles recorded that are trucks for this date is: 10
+The average number of Bikes per hour for this date is: 7
+The total number of vehicles recorded as over the speed limit for this date: 419
+The total number of vehicles recorded through Elm Avenue/Rabbit Road junction is: 494
+The total number of vehicles recorded through Hanley Highway/Westway junction is: 0
+10.53: % of vehicles recorded through the Elm Avenue/Rabbit Road are scooters.
+Rainy Hours: No rain hour records were found
+The hour with highest number of vehicles on Hanley/Westway is: 18:00 hour ; with 39 vehicles
+
+	*************************Processed outcomes for traffic_data16062024.csv***************************
+
+The total number of vehicles for this date is: 101
+The total number of trucks recorded for this date is: 11
+The total number of electric vehicles recorded for this date is: 29
+The total number of two-wheeled vehicles for this date is: 101
+The total number of Buses leaving Elm Avenue/Rabbit Road heading North is: 0
+The total number of vehicles through both junctions not turning left or right is: 38
+The percentage of total vehicles recorded that are trucks for this date is: 10
+The average number of Bikes per hour for this date is: 0
+The total number of vehicles recorded as over the speed limit for this date: 42
+The total number of vehicles recorded through Elm Avenue/Rabbit Road junction is: 52
+The total number of vehicles recorded through Hanley Highway/Westway junction is: 0
+5.77: % of vehicles recorded through the Elm Avenue/Rabbit Road are scooters.
+Rainy Hours: No rain hour records were found
+The hour with highest number of vehicles on Hanley/Westway is: 01:00 hour ; with 5 vehicles
+
+	*************************Processed outcomes for traffic_data21062024.csv***************************
+
+The total number of vehicles for this date is: 1334
+The total number of trucks recorded for this date is: 138
+The total number of electric vehicles recorded for this date is: 442
+The total number of two-wheeled vehicles for this date is: 1334
+The total number of Buses leaving Elm Avenue/Rabbit Road heading North is: 19
+The total number of vehicles through both junctions not turning left or right is: 494
+The percentage of total vehicles recorded that are trucks for this date is: 10
+The average number of Bikes per hour for this date is: 9
+The total number of vehicles recorded as over the speed limit for this date: 532
+The total number of vehicles recorded through Elm Avenue/Rabbit Road junction is: 651
+The total number of vehicles recorded through Hanley Highway/Westway junction is: 0
+9.98: % of vehicles recorded through the Elm Avenue/Rabbit Road are scooters.
+Rainy Hours: No rain hour records were found
+The hour with highest number of vehicles on Hanley/Westway is: 18:00 hour ; with 71 vehicles
+
+	*************************Processed outcomes for traffic_data16062024.csv***************************
+
+The total number of vehicles for this date is: 101
+The total number of trucks recorded for this date is: 11
+The total number of electric vehicles recorded for this date is: 29
+The total number of two-wheeled vehicles for this date is: 101
+The total number of Buses leaving Elm Avenue/Rabbit Road heading North is: 0
+The total number of vehicles through both junctions not turning left or right is: 38
+The percentage of total vehicles recorded that are trucks for this date is: 10
+The average number of Bikes per hour for this date is: 0
+The total number of vehicles recorded as over the speed limit for this date: 42
+The total number of vehicles recorded through Elm Avenue/Rabbit Road junction is: 52
+The total number of vehicles recorded through Hanley Highway/Westway junction is: 0
+5.77: % of vehicles recorded through the Elm Avenue/Rabbit Road are scooters.
+Rainy Hours: No rain hour records were found
+The hour with highest number of vehicles on Hanley/Westway is: 01:00 hour ; with 5 vehicles
+
